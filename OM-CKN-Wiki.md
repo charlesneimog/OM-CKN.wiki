@@ -4,4 +4,4 @@ Temos o objetivo de ser o mais didáticos possíveis, portanto se há alguma dú
 
 Clicando abaixo você será redirecionado para uma série de mini-tutoriais de como tornar o OM# uma ferramenta para o estudo do áudio digital. 
 
-[OM-CKN WIKI](charlesneimog.com) **<- Clique aqui.**
+[OM-CKN WIKI](https://www.charlesneimog.com/) **<- Clique aqui.**
