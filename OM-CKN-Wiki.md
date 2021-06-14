@@ -6,6 +6,9 @@ Clicando abaixo você será redirecionado para uma série de mini-tutoriais de c
 
 [OM-CKN WIKI](https://www.charlesneimog.com/) **<- Clique aqui.**
 
+
+
+
 ### Como instalar a OM-CKN no OM-sharp.
 
 O primeiro passo óbvio é fazer o download da biblioteca, no entanto pode haver problemas. Como por exemplo não saber a diferença entre um release e o código fonte. A não ser que você seja programador, evite baixar o código fonte, prefira os releases.
