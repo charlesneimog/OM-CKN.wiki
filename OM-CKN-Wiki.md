@@ -2,4 +2,6 @@ A OM-CKN é uma biblioteca que tem o objetivo de construir formas de aprender so
 
 Temos o objetivo de ser o mais didáticos possíveis, portanto se há alguma dúvida não deixe de nos(me) escrever: charlesneimog@outlook.com.
 
-Abaixo você verá uma série de mini-tutoriais de como tornar o OM# uma ferramenta para o estudo do áudio digital. 
+Clicando abaixo você será redirecionado para uma série de mini-tutoriais de como tornar o OM# uma ferramenta para o estudo do áudio digital. 
+
+[OM-CKN WIKI](charlesneimog.com) **<- Clique aqui.**
