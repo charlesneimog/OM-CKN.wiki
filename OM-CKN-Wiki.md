@@ -15,4 +15,10 @@ O primeiro passo óbvio é fazer o download da biblioteca, no entanto pode haver
 
 Para baixar os releases das bibliotecas que estão no Github é simples. Primeiro clique no link a direita da página da biblioteca. 
 
+
 ![Baixar releases](https://github.com/charlesneimog/OM-CKN/blob/master/Wiki/Releases.png)
+
+Em sequência você será redirecionado para a página de releases, então encontre o arquivo .zip e o baixe.
+
+
+![Baixar releases](https://github.com/charlesneimog/OM-CKN/blob/master/Wiki/OM-JI%20download%20release.png)
