@@ -1,1 +1,1 @@
-Welcome to the OM-CKN wiki!
+A OM-CKN é uma biblioteca que tem o objetivo de construir formas de aprender sobre processamentos digitais, normalmente escondidos em códigos compilados, e assim evitar que padronizações de procedimentos influenciem escolhas estéticas.
